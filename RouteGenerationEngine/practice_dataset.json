@@ -1,0 +1,661 @@
+{
+  "depot": {
+    "x": 0.0,
+    "y": 0.0,
+    "speed_km_per_min": 1.0,
+    "max_shift_min": 480,
+    "overtime_penalty_per_min": 5.0
+  },
+  "vans": [
+    {
+      "id": "VAN-01",
+      "max_weight_kg": 140.0,
+      "fixed_cost": 75.0,
+      "cost_per_km": 0.55
+    },
+    {
+      "id": "VAN-02",
+      "max_weight_kg": 140.0,
+      "fixed_cost": 75.0,
+      "cost_per_km": 0.55
+    },
+    {
+      "id": "VAN-03",
+      "max_weight_kg": 140.0,
+      "fixed_cost": 75.0,
+      "cost_per_km": 0.55
+    },
+    {
+      "id": "VAN-04",
+      "max_weight_kg": 210.0,
+      "fixed_cost": 105.0,
+      "cost_per_km": 0.72
+    },
+    {
+      "id": "VAN-05",
+      "max_weight_kg": 210.0,
+      "fixed_cost": 105.0,
+      "cost_per_km": 0.72
+    },
+    {
+      "id": "VAN-06",
+      "max_weight_kg": 210.0,
+      "fixed_cost": 105.0,
+      "cost_per_km": 0.72
+    },
+    {
+      "id": "VAN-07",
+      "max_weight_kg": 300.0,
+      "fixed_cost": 145.0,
+      "cost_per_km": 0.92
+    },
+    {
+      "id": "VAN-08",
+      "max_weight_kg": 300.0,
+      "fixed_cost": 145.0,
+      "cost_per_km": 0.92
+    }
+  ],
+  "parcels": [
+    {
+      "id": "P-001",
+      "x": -8.8,
+      "y": -23.3,
+      "weight_kg": 5.5,
+      "window_start_min": 159,
+      "window_end_min": 216,
+      "service_time_min": 8,
+      "late_penalty_per_min": 4.44
+    },
+    {
+      "id": "P-002",
+      "x": -2.5,
+      "y": -17.8,
+      "weight_kg": 27.8,
+      "window_start_min": 90,
+      "window_end_min": 357,
+      "service_time_min": 5,
+      "late_penalty_per_min": 0.91
+    },
+    {
+      "id": "P-003",
+      "x": -4.6,
+      "y": -18.2,
+      "weight_kg": 24.4,
+      "window_start_min": 110,
+      "window_end_min": 207,
+      "service_time_min": 10,
+      "late_penalty_per_min": 1.78
+    },
+    {
+      "id": "P-004",
+      "x": 14.6,
+      "y": 13.1,
+      "weight_kg": 5.7,
+      "window_start_min": 74,
+      "window_end_min": 141,
+      "service_time_min": 6,
+      "late_penalty_per_min": 4.08
+    },
+    {
+      "id": "P-005",
+      "x": -9.9,
+      "y": -14.5,
+      "weight_kg": 42.5,
+      "window_start_min": 93,
+      "window_end_min": 372,
+      "service_time_min": 5,
+      "late_penalty_per_min": 0.59
+    },
+    {
+      "id": "P-006",
+      "x": -18.6,
+      "y": 33.6,
+      "weight_kg": 8.8,
+      "window_start_min": 202,
+      "window_end_min": 319,
+      "service_time_min": 8,
+      "late_penalty_per_min": 2.14
+    },
+    {
+      "id": "P-007",
+      "x": 10.2,
+      "y": 4.3,
+      "weight_kg": 13.4,
+      "window_start_min": 23,
+      "window_end_min": 134,
+      "service_time_min": 4,
+      "late_penalty_per_min": 1.68
+    },
+    {
+      "id": "P-008",
+      "x": 21.1,
+      "y": -0.4,
+      "weight_kg": 41.8,
+      "window_start_min": 274,
+      "window_end_min": 323,
+      "service_time_min": 8,
+      "late_penalty_per_min": 4.07
+    },
+    {
+      "id": "P-009",
+      "x": -4.7,
+      "y": -11.6,
+      "weight_kg": 26.3,
+      "window_start_min": 62,
+      "window_end_min": 179,
+      "service_time_min": 8,
+      "late_penalty_per_min": 1.4
+    },
+    {
+      "id": "P-010",
+      "x": -23.3,
+      "y": -8.3,
+      "weight_kg": 8.5,
+      "window_start_min": 41,
+      "window_end_min": 324,
+      "service_time_min": 4,
+      "late_penalty_per_min": 0.64
+    },
+    {
+      "id": "P-011",
+      "x": 10.9,
+      "y": -8.7,
+      "weight_kg": 17.0,
+      "window_start_min": 50,
+      "window_end_min": 187,
+      "service_time_min": 10,
+      "late_penalty_per_min": 1.97
+    },
+    {
+      "id": "P-012",
+      "x": -9.2,
+      "y": -15.7,
+      "weight_kg": 6.7,
+      "window_start_min": 286,
+      "window_end_min": 389,
+      "service_time_min": 4,
+      "late_penalty_per_min": 1.72
+    },
+    {
+      "id": "P-013",
+      "x": -12.7,
+      "y": -24.8,
+      "weight_kg": 9.1,
+      "window_start_min": 150,
+      "window_end_min": 425,
+      "service_time_min": 6,
+      "late_penalty_per_min": 0.51
+    },
+    {
+      "id": "P-014",
+      "x": -17.9,
+      "y": 39.6,
+      "weight_kg": 8.9,
+      "window_start_min": 90,
+      "window_end_min": 192,
+      "service_time_min": 6,
+      "late_penalty_per_min": 1.44
+    },
+    {
+      "id": "P-015",
+      "x": -23.5,
+      "y": 39.4,
+      "weight_kg": 12.1,
+      "window_start_min": 189,
+      "window_end_min": 406,
+      "service_time_min": 10,
+      "late_penalty_per_min": 0.89
+    },
+    {
+      "id": "P-016",
+      "x": 18.8,
+      "y": 5.0,
+      "weight_kg": 18.9,
+      "window_start_min": 163,
+      "window_end_min": 383,
+      "service_time_min": 10,
+      "late_penalty_per_min": 0.52
+    },
+    {
+      "id": "P-017",
+      "x": -3.1,
+      "y": 37.6,
+      "weight_kg": 38.8,
+      "window_start_min": 192,
+      "window_end_min": 429,
+      "service_time_min": 8,
+      "late_penalty_per_min": 0.89
+    },
+    {
+      "id": "P-018",
+      "x": -26.4,
+      "y": -2.9,
+      "weight_kg": 14.7,
+      "window_start_min": 293,
+      "window_end_min": 344,
+      "service_time_min": 4,
+      "late_penalty_per_min": 4.54
+    },
+    {
+      "id": "P-019",
+      "x": 17.3,
+      "y": -2.5,
+      "weight_kg": 27.7,
+      "window_start_min": 134,
+      "window_end_min": 275,
+      "service_time_min": 8,
+      "late_penalty_per_min": 1.33
+    },
+    {
+      "id": "P-020",
+      "x": -2.7,
+      "y": 11.6,
+      "weight_kg": 5.1,
+      "window_start_min": 99,
+      "window_end_min": 380,
+      "service_time_min": 4,
+      "late_penalty_per_min": 0.8
+    },
+    {
+      "id": "P-021",
+      "x": 10.5,
+      "y": 6.8,
+      "weight_kg": 17.9,
+      "window_start_min": 330,
+      "window_end_min": 405,
+      "service_time_min": 6,
+      "late_penalty_per_min": 4.48
+    },
+    {
+      "id": "P-022",
+      "x": -17.2,
+      "y": 44.5,
+      "weight_kg": 27.0,
+      "window_start_min": 342,
+      "window_end_min": 402,
+      "service_time_min": 8,
+      "late_penalty_per_min": 3.39
+    },
+    {
+      "id": "P-023",
+      "x": -20.8,
+      "y": 36.5,
+      "weight_kg": 6.2,
+      "window_start_min": 251,
+      "window_end_min": 381,
+      "service_time_min": 6,
+      "late_penalty_per_min": 1.82
+    },
+    {
+      "id": "P-024",
+      "x": -23.4,
+      "y": 44.4,
+      "weight_kg": 4.6,
+      "window_start_min": 191,
+      "window_end_min": 265,
+      "service_time_min": 5,
+      "late_penalty_per_min": 4.26
+    },
+    {
+      "id": "P-025",
+      "x": -16.4,
+      "y": 46.8,
+      "weight_kg": 13.8,
+      "window_start_min": 296,
+      "window_end_min": 418,
+      "service_time_min": 5,
+      "late_penalty_per_min": 2.16
+    },
+    {
+      "id": "P-026",
+      "x": -10.2,
+      "y": -7.4,
+      "weight_kg": 41.5,
+      "window_start_min": 296,
+      "window_end_min": 356,
+      "service_time_min": 8,
+      "late_penalty_per_min": 4.41
+    },
+    {
+      "id": "P-027",
+      "x": -4.4,
+      "y": -7.3,
+      "weight_kg": 17.7,
+      "window_start_min": 17,
+      "window_end_min": 164,
+      "service_time_min": 5,
+      "late_penalty_per_min": 1.75
+    },
+    {
+      "id": "P-028",
+      "x": -11.8,
+      "y": 44.8,
+      "weight_kg": 5.1,
+      "window_start_min": 340,
+      "window_end_min": 395,
+      "service_time_min": 4,
+      "late_penalty_per_min": 4.16
+    },
+    {
+      "id": "P-029",
+      "x": -9.3,
+      "y": -13.5,
+      "weight_kg": 7.7,
+      "window_start_min": 66,
+      "window_end_min": 338,
+      "service_time_min": 10,
+      "late_penalty_per_min": 0.51
+    },
+    {
+      "id": "P-030",
+      "x": -7.6,
+      "y": -39.9,
+      "weight_kg": 27.4,
+      "window_start_min": 170,
+      "window_end_min": 420,
+      "service_time_min": 6,
+      "late_penalty_per_min": 0.93
+    },
+    {
+      "id": "P-031",
+      "x": -9.6,
+      "y": -15.7,
+      "weight_kg": 14.6,
+      "window_start_min": 97,
+      "window_end_min": 198,
+      "service_time_min": 4,
+      "late_penalty_per_min": 2.35
+    },
+    {
+      "id": "P-032",
+      "x": 26.3,
+      "y": -25.1,
+      "weight_kg": 33.0,
+      "window_start_min": 71,
+      "window_end_min": 130,
+      "service_time_min": 6,
+      "late_penalty_per_min": 4.84
+    },
+    {
+      "id": "P-033",
+      "x": -13.8,
+      "y": 31.2,
+      "weight_kg": 12.1,
+      "window_start_min": 85,
+      "window_end_min": 195,
+      "service_time_min": 10,
+      "late_penalty_per_min": 2.22
+    },
+    {
+      "id": "P-034",
+      "x": 22.5,
+      "y": 12.1,
+      "weight_kg": 6.2,
+      "window_start_min": 334,
+      "window_end_min": 429,
+      "service_time_min": 4,
+      "late_penalty_per_min": 1.93
+    },
+    {
+      "id": "P-035",
+      "x": -39.5,
+      "y": -13.0,
+      "weight_kg": 32.3,
+      "window_start_min": 190,
+      "window_end_min": 428,
+      "service_time_min": 10,
+      "late_penalty_per_min": 0.98
+    },
+    {
+      "id": "P-036",
+      "x": 14.6,
+      "y": 7.0,
+      "weight_kg": 32.4,
+      "window_start_min": 103,
+      "window_end_min": 307,
+      "service_time_min": 6,
+      "late_penalty_per_min": 0.69
+    },
+    {
+      "id": "P-037",
+      "x": 13.1,
+      "y": 7.4,
+      "weight_kg": 8.7,
+      "window_start_min": 135,
+      "window_end_min": 415,
+      "service_time_min": 6,
+      "late_penalty_per_min": 0.98
+    },
+    {
+      "id": "P-038",
+      "x": 8.0,
+      "y": 6.4,
+      "weight_kg": 13.2,
+      "window_start_min": 39,
+      "window_end_min": 173,
+      "service_time_min": 8,
+      "late_penalty_per_min": 2.14
+    },
+    {
+      "id": "P-039",
+      "x": -32.3,
+      "y": -4.6,
+      "weight_kg": 15.8,
+      "window_start_min": 216,
+      "window_end_min": 291,
+      "service_time_min": 8,
+      "late_penalty_per_min": 4.35
+    },
+    {
+      "id": "P-040",
+      "x": 23.4,
+      "y": 12.9,
+      "weight_kg": 7.2,
+      "window_start_min": 323,
+      "window_end_min": 432,
+      "service_time_min": 5,
+      "late_penalty_per_min": 1.96
+    },
+    {
+      "id": "P-041",
+      "x": -28.2,
+      "y": -13.6,
+      "weight_kg": 11.6,
+      "window_start_min": 111,
+      "window_end_min": 386,
+      "service_time_min": 8,
+      "late_penalty_per_min": 0.94
+    },
+    {
+      "id": "P-042",
+      "x": -12.2,
+      "y": 31.6,
+      "weight_kg": 20.6,
+      "window_start_min": 296,
+      "window_end_min": 369,
+      "service_time_min": 8,
+      "late_penalty_per_min": 4.4
+    },
+    {
+      "id": "P-043",
+      "x": -0.6,
+      "y": -12.8,
+      "weight_kg": 14.0,
+      "window_start_min": 86,
+      "window_end_min": 188,
+      "service_time_min": 8,
+      "late_penalty_per_min": 1.72
+    },
+    {
+      "id": "P-044",
+      "x": -23.2,
+      "y": -14.9,
+      "weight_kg": 13.2,
+      "window_start_min": 230,
+      "window_end_min": 362,
+      "service_time_min": 4,
+      "late_penalty_per_min": 1.5
+    },
+    {
+      "id": "P-045",
+      "x": -30.3,
+      "y": -3.1,
+      "weight_kg": 29.2,
+      "window_start_min": 167,
+      "window_end_min": 387,
+      "service_time_min": 6,
+      "late_penalty_per_min": 0.75
+    },
+    {
+      "id": "P-046",
+      "x": -5.8,
+      "y": -11.4,
+      "weight_kg": 9.9,
+      "window_start_min": 51,
+      "window_end_min": 257,
+      "service_time_min": 8,
+      "late_penalty_per_min": 0.5
+    },
+    {
+      "id": "P-047",
+      "x": 13.5,
+      "y": 17.4,
+      "weight_kg": 20.4,
+      "window_start_min": 107,
+      "window_end_min": 181,
+      "service_time_min": 10,
+      "late_penalty_per_min": 4.08
+    },
+    {
+      "id": "P-048",
+      "x": 12.6,
+      "y": 4.0,
+      "weight_kg": 4.1,
+      "window_start_min": 279,
+      "window_end_min": 426,
+      "service_time_min": 4,
+      "late_penalty_per_min": 1.65
+    },
+    {
+      "id": "P-049",
+      "x": -26.7,
+      "y": -3.0,
+      "weight_kg": 21.6,
+      "window_start_min": 124,
+      "window_end_min": 418,
+      "service_time_min": 6,
+      "late_penalty_per_min": 0.79
+    },
+    {
+      "id": "P-050",
+      "x": 43.2,
+      "y": 27.9,
+      "weight_kg": 4.7,
+      "window_start_min": 142,
+      "window_end_min": 191,
+      "service_time_min": 6,
+      "late_penalty_per_min": 4.35
+    },
+    {
+      "id": "P-051",
+      "x": 13.8,
+      "y": 21.4,
+      "weight_kg": 17.2,
+      "window_start_min": 44,
+      "window_end_min": 188,
+      "service_time_min": 5,
+      "late_penalty_per_min": 1.39
+    },
+    {
+      "id": "P-052",
+      "x": -25.6,
+      "y": -11.6,
+      "weight_kg": 4.4,
+      "window_start_min": 284,
+      "window_end_min": 403,
+      "service_time_min": 8,
+      "late_penalty_per_min": 1.83
+    },
+    {
+      "id": "P-053",
+      "x": -24.9,
+      "y": -2.0,
+      "weight_kg": 10.6,
+      "window_start_min": 340,
+      "window_end_min": 403,
+      "service_time_min": 8,
+      "late_penalty_per_min": 3.29
+    },
+    {
+      "id": "P-054",
+      "x": -29.3,
+      "y": -2.0,
+      "weight_kg": 18.7,
+      "window_start_min": 268,
+      "window_end_min": 403,
+      "service_time_min": 6,
+      "late_penalty_per_min": 1.85
+    },
+    {
+      "id": "P-055",
+      "x": -12.9,
+      "y": 40.3,
+      "weight_kg": 15.9,
+      "window_start_min": 208,
+      "window_end_min": 312,
+      "service_time_min": 10,
+      "late_penalty_per_min": 2.3
+    },
+    {
+      "id": "P-056",
+      "x": -25.7,
+      "y": -12.5,
+      "weight_kg": 12.8,
+      "window_start_min": 186,
+      "window_end_min": 443,
+      "service_time_min": 8,
+      "late_penalty_per_min": 0.68
+    },
+    {
+      "id": "P-057",
+      "x": -14.2,
+      "y": 40.6,
+      "weight_kg": 21.8,
+      "window_start_min": 303,
+      "window_end_min": 350,
+      "service_time_min": 5,
+      "late_penalty_per_min": 3.14
+    },
+    {
+      "id": "P-058",
+      "x": -25.3,
+      "y": -18.8,
+      "weight_kg": 27.3,
+      "window_start_min": 92,
+      "window_end_min": 191,
+      "service_time_min": 6,
+      "late_penalty_per_min": 1.7
+    },
+    {
+      "id": "P-059",
+      "x": 35.2,
+      "y": -12.9,
+      "weight_kg": 24.7,
+      "window_start_min": 126,
+      "window_end_min": 262,
+      "service_time_min": 6,
+      "late_penalty_per_min": 1.54
+    },
+    {
+      "id": "P-060",
+      "x": -8.5,
+      "y": 17.5,
+      "weight_kg": 21.2,
+      "window_start_min": 34,
+      "window_end_min": 104,
+      "service_time_min": 10,
+      "late_penalty_per_min": 4.37
+    }
+  ]
+}
